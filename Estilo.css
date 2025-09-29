@@ -1,0 +1,89 @@
+/* Archivo externo de estilos para el currículum */
+
+/* Selector de etiqueta */
+p {
+  color: green;
+  font-size: 1.1em;
+}
+
+/* Selector de clase */
+.destacado {
+  font-weight: bold;
+  background-color: #fffae6;
+  padding: 0.5em 1em;
+  border-radius: 8px;
+}
+
+/* Selector de id */                
+#titulo {
+  text-align: center;
+  color: rgb(0,128,255);
+  margin-bottom: 1.5rem;
+}
+
+/* Selector descendiente */
+div p {
+  font-style: italic;
+}
+
+/* Selector de hijo */
+ul > li {
+  margin-bottom: 0.5em;
+}
+
+/* Selectores de interacción */
+a:hover {
+  color: red;
+  text-decoration: underline;
+}
+td:hover {
+  background-color: #ffebcc;
+}
+
+/* Modelo de caja aplicado a una sección */
+section.caja {
+  margin: 20px 10%;
+  padding: 2em;
+  border: 2px solid #ff5733; /* HEX */
+  width: 80%;
+  background: #f9f9f9;
+  border-radius: 12px;
+}
+
+/* Tablas estilizadas */
+table {
+  border-collapse: collapse; /* Requisito */
+  width: 100%;
+  font-size: 1rem;
+}
+thead {
+  background: rgb(0,128,255);
+  color: #fff;
+}
+tbody tr:nth-child(even) {
+  background: #e6f2ff;
+}
+tbody tr:nth-child(odd) {
+  background: #fff;
+}
+tbody tr:hover {
+  background: #fffae6;
+}
+td, th {
+  border: 1px solid #bbb;
+  padding: 0.5em 1em;
+}
+
+/* Unidades variadas */
+h1 {
+  font-size: 2.5rem;
+  margin-top: 24px;
+  margin-bottom: 1em;
+}
+h2 {
+  font-size: 2em;
+  margin: 1em 0 0.5em 0;
+  color: rgb(15, 8, 149);
+}
+
+/* Comentario: Este archivo contiene todos los estilos requeridos para el currículum */
